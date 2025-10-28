@@ -1,0 +1,7 @@
+com\event\dao\UserDao.class
+com\event\controller\EventServlet.class
+com\event\bean\User.class
+com\event\controller\AuthServlet.class
+com\event\dao\EventDao.class
+com\event\bean\Event.class
+com\event\util\DBConnection.class
